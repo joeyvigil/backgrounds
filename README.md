@@ -5,10 +5,7 @@ This repository contains a collection of backgrounds designed for personal compu
 
 ## Preview
 
-![1026240.jpg](all/1026240.jpg)
-![1026967.jpg](all/1026967.jpg)
-![1027229.jpg](all/1027229.jpg)
-![1036178.jpg](all/1036178.jpg)
+
 ![15Fwkys.png](all/15Fwkys.png)
 ![3aPmIE7.jpg](all/3aPmIE7.jpg)
 ![4dyq6bo.png](all/4dyq6bo.png)
@@ -26,6 +23,10 @@ This repository contains a collection of backgrounds designed for personal compu
 ![a81UHsD.jpg](all/a81UHsD.jpg)
 ![ai6v0uX.jpg](all/ai6v0uX.jpg)
 ![AVzfnFh.jpg](all/AVzfnFh.jpg)
+![1026240.jpg](all/1026240.jpg)
+![1026967.jpg](all/1026967.jpg)
+![1027229.jpg](all/1027229.jpg)
+![1036178.jpg](all/1036178.jpg)
 ![a_black_and_white_photo_of_a_city.png](all/a_black_and_white_photo_of_a_city.png)
 ![a_blue_background_with_cartoon_characters.jpg](all/a_blue_background_with_cartoon_characters.jpg)
 ![a_bridge_with_a_view_of_a_city.jpg](all/a_bridge_with_a_view_of_a_city.jpg)
